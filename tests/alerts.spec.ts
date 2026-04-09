@@ -30,6 +30,7 @@ test("alerts example having ok and cancel button", async ({page})=>{
    
    let msg=await page.locator("p#demo").textContent()
    console.log(msg)
+   console.log ("githubtesting")
 
 })
 test("alerts example having input and ok and cancel button", async ({page})=>{
