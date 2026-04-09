@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1","validate the product name and price in cart is same product added","chromium","2026-03-23","skipped","2026-03-23","","saucedemotesting.spec.ts","",""
+"","4","verify with valid login credentials","chromium","2026-03-23","skipped","2026-03-23","","saucedemotesting.spec.ts","",""
+"","5389","Verify to checkout the product","chromium","2026-03-23","passed","2026-03-23","","saucedemotesting.spec.ts","",""
+"","0","Verify the products are sorted based on selection","chromium","2026-03-23","skipped","2026-03-23","","saucedemotesting.spec.ts","",""
+"","1","verify with Invalid login credentials","chromium","2026-03-23","skipped","2026-03-23","","saucedemotesting.spec.ts","",""
+"","1","Veirfy the no of products in the Products Page","chromium","2026-03-23","skipped","2026-03-23","","saucedemotesting.spec.ts","",""
+"","2678","verify to remove product from cart","chromium","2026-03-23","passed","2026-03-23","","saucedemotesting.spec.ts","",""

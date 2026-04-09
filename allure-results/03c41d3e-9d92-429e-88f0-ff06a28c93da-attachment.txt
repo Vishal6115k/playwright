@@ -1,0 +1,1 @@
+passed: product removed successfully
